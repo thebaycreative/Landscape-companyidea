@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul & Bash Property Landscape Services | San Jose</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary-green: #2d5a27;
+            --light-green: #eef3eb;
+            --dark-text: #333;
+            --light-text: #fff;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 { margin: 0; }
+        
+        /* Navigation */
+        nav {
+            background-color: var(--primary-green);
+            color: var(--light-text);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 { font-size: 1.5rem; letter-spacing: 1px; }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: var(--light-text);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        .cta-btn {
+            background-color: #f4a261;
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .cta-btn:hover { background-color: #e76f51; }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: var(--light-green);
+        }
+
+        .about h2 { color: var(--primary-green); margin-bottom: 20px; }
+        .about p { max-width: 700px; margin: 0 auto; font-size: 1.1rem; }
+
+        /* Services Section */
+        .services {
+            padding: 60px 5%;
+            text-align: center;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover { transform: translateY(-5px); }
+
+        .service-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .service-content { padding: 20px; }
+        .service-content h3 { color: var(--primary-green); margin-bottom: 10px; }
+
+        /* Footer / Contact */
+        footer {
+            background-color: var(--dark-text);
+            color: var(--light-text);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer a { color: #f4a261; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h1>Paul & Bash</h1>
+        <div>San Jose, CA</div>
+    </nav>
+
+    <section class="hero">
+        <h2>Exceptional Quality. Local Roots.</h2>
+        <p>We are a small, dedicated landscaping team serving San Jose and the greater Bay Area. We don't just mow lawns; we craft outdoor living spaces.</p>
+        <a href="#contact" class="cta-btn">Get a Free Estimate</a>
+    </section>
+
+    <section class="about">
+        <h2>Why Choose Paul & Bash?</h2>
+        <p>As a small business, we take the time to get every detail right. You aren't just an address on a massive route sheet. We deliver custom, high-end property maintenance and hardscaping with a personal touch that the big corporate crews simply can't match.</p>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1592424001809-8c4624d288d4?auto=format&fit=crop&w=500&q=60" alt="Lawn Care">
+                <div class="service-content">
+                    <h3>Precision Lawn Care</h3>
+                    <p>Expert mowing, edging, and seasonal fertilization to keep your property looking pristine year-round.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=500&q=60" alt="Hardscaping">
+                <div class="service-content">
+                    <h3>Custom Hardscaping</h3>
+                    <p>Beautiful stone pathways, patios, and retaining walls designed to elevate your outdoor space.</p>
+                </div>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1416879598466-0bfdf8628ef5?auto=format&fit=crop&w=500&q=60" alt="Garden Maintenance">
+                <div class="service-content">
+                    <h3>Garden & Bed Maintenance</h3>
+                    <p>Weeding, mulching, and tailored planting to ensure your yard thrives in the California climate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Ready to transform your property?</h2>
+        <p>Serving San Jose and surrounding communities.</p>
+        <p>Email us at: <a href="mailto:hello@paulandbash.com">hello@paulandbash.com</a></p>
+        <p>Call us: (408) 555-0199</p>
+        <p style="margin-top: 30px; font-size: 0.9rem; color: #aaa;">&copy; 2026 Paul & Bash Property Landscape Services. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
